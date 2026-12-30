@@ -1,0 +1,20 @@
+
+apiVersion: backstage.io/v1alpha1
+kind: Component
+metadata:
+  name: shopivo-cart-service
+  description: Shopping cart microservice built with Go, the standard library and MongoDB, integrating with Auth and Product services.
+  links:
+    - title: Cart API
+      url: http://cart.shopivo.online
+  annotations:
+    github.com/project-slug: Smikey1org/shopivo-cart-service
+    backstage.io/techdocs-ref: dir:.
+spec:
+  # Allowed: service, website, library
+  type: service
+
+  owner: shopivo-cart-team
+
+  # Allowed: experimental, production, deprecated
+  lifecycle: production
